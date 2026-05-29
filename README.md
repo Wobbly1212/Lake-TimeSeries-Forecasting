@@ -107,7 +107,7 @@ The notebook loads the dataset from `../data/lakes_fe.csv`, so run it from the `
 
 ## Author
 
-**Mohammad Hossein Darabi** — M.Sc. Data Science
+**Diako Darabi** — M.Sc. Data Science
 GitHub: [@Wobbly1212](https://github.com/Wobbly1212)
 
 ## License
