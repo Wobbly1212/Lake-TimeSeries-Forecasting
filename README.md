@@ -44,8 +44,10 @@ All models are evaluated on the same chronological hold-out using Mean Absolute 
 | SARIMAX   | Lake Level  | 139.448 | 167.495 |
 | VAR       | Flow Rate   | 3.1652  | 5.0141  |
 | VAR       | Lake Level  | 2.4826  | 3.6123  |
-| **LSTM**  | Flow Rate   | 1.8270  | 3.2262  |
-| **LSTM**  | Lake Level  | **1.0141** | **1.2869** |
+| **LSTM**  | Flow Rate   | 1.9382  | 3.3039  |
+| **LSTM**  | Lake Level  | **0.9642** | **1.2284** |
+
+> The LSTM's `MinMaxScaler` is fit on the **training period only** (not the full series), so the reported errors are free of look-ahead leakage. The run is seeded for reproducibility — re-running the LSTM cell reproduces the numbers above.
 
 **Takeaways:**
 
